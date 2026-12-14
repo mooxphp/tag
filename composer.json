@@ -17,14 +17,15 @@
         }
     ],
     "require": {
-        "moox/core": "5.0.12",
-        "moox/localization": "*",
-        "moox/media": "*"
+        "moox/core": "5.3.0",
+        "moox/localization": "5.3.0",
+        "moox/media": "5.3.0"
     },
     "autoload": {
         "psr-4": {
             "Moox\\Tag\\": "src/",
-            "Moox\\Tag\\Database\\Factories\\": "database/factories"
+            "Moox\\Tag\\Database\\Factories\\": "database/factories",
+            "Moox\\Tag\\Database\\Seeders\\": "database/seeders"
         }
     },
     "extra": {
@@ -34,12 +35,15 @@
             ]
         },
         "moox": {
-            "stability": "stable"
+            "stability": "stable",
+            "install": {
+                "seed": "database/seeders/TagSeeder.php"
+            }
         }
     },
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.0.12"
+        "moox/devtools": "5.3.0"
     },
     "config": {
         "allow-plugins": {
